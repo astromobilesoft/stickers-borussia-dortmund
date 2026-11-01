@@ -3,12 +3,18 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"team2627",
+         "name":"Team 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"30"
+      },      
+      {
          "identifier":"dfbpokal2627f16",
          "name":"vs Werder Bremen",
          "animated_sticker_pack":false,
          "stickers":"23"
       },
-       {
+      {
          "identifier":"bundesliga2627f7",
          "name":"vs Eintracht Frankfurt",
          "animated_sticker_pack":false,
